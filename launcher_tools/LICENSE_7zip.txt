@@ -1,0 +1,18 @@
+7-Zip 命令行组件（7z.exe / 7z.dll）
+====================================
+
+组件版本：7-Zip 26.05（2026-10-21）
+获取来源：https://github.com/ip7z/7zip/releases/download/26.05/7z2605-x64.exe
+官方下载页：https://www.7-zip.org/download.html
+版权声明：7-Zip Copyright (C) 1999-2026 Igor Pavlov.
+
+许可：
+  - 7z.dll：主体为 GNU LGPL 2.1 或更高版本；部分代码适用「带 unRAR license
+    restriction 的 LGPL」及 BSD 2/3-clause 许可。
+  - 其余文件：GNU LGPL。
+  - 以二进制形式再分发时，必须随附相关许可信息 —— 本目录中的 License.txt
+    即官方安装包自带的完整许可声明原文。
+
+用途：本启动器仅在导入 .rar / .7z 格式的 Mod 压缩包时调用该组件；
+      .zip 由 .NET 原生 System.IO.Compression 处理，不依赖此外部程序。
+      7z.exe / 7z.dll 只被复制到 launcher_tools\ 目录，不修改游戏任何原有文件。
